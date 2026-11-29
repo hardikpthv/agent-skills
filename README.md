@@ -32,6 +32,7 @@ skill can be loaded by different agents.
 | Software Engineering | [`repo-setup-basic`](skills/software-engineering/repo-setup-basic/) | Bootstrap a new repo/monorepo — hello-world scaffold + agent files with clean-code/security/perf standards baked in. |
 | Software Engineering | [`project-memory-basic`](skills/software-engineering/project-memory-basic/) | Capture a repo's deep context — purpose, architecture decisions + rationale, domain knowledge — into a portable memory for any agent. |
 | Software Engineering | [`domain-categorisation-basic`](skills/software-engineering/domain-categorisation-basic/) | Check and fix how corporate web filters (Symantec, Palo Alto, Fortinet, …) categorise your domains, then track recategorisation requests. |
+| Software Engineering | [`prove-it`](skills/software-engineering/prove-it/) | Before claiming done/fixed/working, run the smallest real check that could prove it wrong, show the evidence, and state what was checked and what was not. |
 | Writing | [`humanizer-basic`](skills/writing/humanizer-basic/) | Strip AI tells and rewrite text to read naturally human. |
 | Writing | [`empathetic-tone-basic`](skills/writing/empathetic-tone-basic/) | Rewrite messages with a warmer, supportive, empathetic tone. |
 | Writing | [`legal-writing-basic`](skills/writing/legal-writing-basic/) | Draft privacy policies, T&C, and disclaimers in formal legal English (not legal advice). |
